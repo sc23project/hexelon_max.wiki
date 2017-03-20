@@ -1,4 +1,0 @@
-## Nápověda
-### Obecné informace
-###
-###
